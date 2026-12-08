@@ -4562,7 +4562,7 @@ async def main():
         TEAM_BOTS = 4
         print_success('[MODE] normal - 4 bots')
     CLAN_ID = ""
-    if _clan.isdigit():
+    CLAN_ID = ""
         AUTO_JOIN_CLAN = False
         print_success(f'[CLAN] clan {_clan} set - sab bots join karenge')
     print_info(f'Match interval: {START_MATCH_INTERVAL}s | Offline: {NEW_MATCH_DELAY}s')
