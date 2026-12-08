@@ -4548,7 +4548,7 @@ async def main():
         return (await loop.run_in_executor(None, input, prompt)).strip()
     print_info('1) Mere saath khelo   (3 bots + tum - friend request + invite)')
     print_info('2) Normal             (4 bots aapas mein khelenge)')
-    _mode = (await _ask('Option chuno (1/2): ')).lower()
+    _mode = "2"
     if _mode.startswith('1') or 'mere' in _mode or 'me' == _mode:
         TEAM_BOTS = 3
         USER_GAME_UID = await _ask('Apna game UID do: ')
