@@ -4561,7 +4561,7 @@ async def main():
     else:
         TEAM_BOTS = 4
         print_success('[MODE] normal - 4 bots')
-    AUTO_JOIN_CLAN = False
+    CLAN_ID = ""
     if _clan.isdigit():
         AUTO_JOIN_CLAN = False
         print_success(f'[CLAN] clan {_clan} set - sab bots join karenge')
