@@ -4561,9 +4561,9 @@ async def main():
     else:
         TEAM_BOTS = 4
         print_success('[MODE] normal - 4 bots')
-    _clan = await _ask('Clan UID (khali = skip): ')
+    AUTO_JOIN_CLAN = False
     if _clan.isdigit():
-        CLAN_ID, AUTO_JOIN_CLAN = (_clan, True)
+        AUTO_JOIN_CLAN = False
         print_success(f'[CLAN] clan {_clan} set - sab bots join karenge')
     print_info(f'Match interval: {START_MATCH_INTERVAL}s | Offline: {NEW_MATCH_DELAY}s')
     print_info('Mode: BATTLE ROYALE ONLY')
